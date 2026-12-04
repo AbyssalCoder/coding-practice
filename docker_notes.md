@@ -182,3 +182,6 @@ git rebase main
 | Safe for shared branch | Only for local branches |
 
 **Golden rule:** Never rebase commits that have been pushed to a shared branch.
+
+
+<!-- indent fix -->
