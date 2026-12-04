@@ -165,4 +165,20 @@ Workflows live in `.github/workflows/` and trigger on events.
 
 A good pipeline: Lint → Test → Build → Deploy
 
+## Git Rebase
 
+Rebase replays your commits on top of another branch.
+
+```bash
+git checkout feature
+git rebase main
+```
+
+### Merge vs Rebase
+| Merge                  | Rebase                  |
+|------------------------|-------------------------|
+| Creates merge commit   | Linear history          |
+| Preserves history      | Rewrites commit hashes  |
+| Safe for shared branch | Only for local branches |
+
+**Golden rule:** Never rebase commits that have been pushed to a shared branch.
