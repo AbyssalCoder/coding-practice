@@ -93,3 +93,12 @@ Topics covered today:
 
 
 <!-- updated examples -->
+
+
+## Update — 2026-12-08
+
+Topics covered today:
+- Docker Networking
+- Docker Containers
+- Caching
+- Docker Compose
