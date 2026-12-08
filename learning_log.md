@@ -112,3 +112,9 @@ Always use nouns for resources, not verbs.
 
 
 <!-- formatting -->
+
+## 2026-12-08
+
+Practiced Docker Networking with some exercises.
+
+Going to revisit this topic next week for deeper understanding.
