@@ -274,3 +274,9 @@ for val in reversed(arr):
 
 
 <!-- indent fix -->
+
+## 2026-12-09
+
+Explored Linux Commands — here are my notes.
+
+The comparison between approaches was really helpful.
