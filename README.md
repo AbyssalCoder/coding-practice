@@ -102,3 +102,12 @@ Topics covered today:
 - Docker Containers
 - Caching
 - Docker Compose
+
+
+## Update — 2026-12-12
+
+Topics covered today:
+- VLAN Basics
+- JWT Authentication
+- Nginx Basics
+- Linear Search
