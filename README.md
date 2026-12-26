@@ -111,3 +111,11 @@ Topics covered today:
 - JWT Authentication
 - Nginx Basics
 - Linear Search
+
+
+## Update — 2026-12-26
+
+Topics covered today:
+- Caching
+- DNS Resolution
+- Array Traversal
