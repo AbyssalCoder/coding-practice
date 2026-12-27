@@ -118,3 +118,9 @@ Always use nouns for resources, not verbs.
 Practiced Docker Networking with some exercises.
 
 Going to revisit this topic next week for deeper understanding.
+
+## 2026-12-27
+
+Revisited Reverse Number and took better notes.
+
+Connecting this to what I learned last week about related concepts.
