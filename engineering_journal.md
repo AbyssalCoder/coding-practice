@@ -30,3 +30,6 @@ This was surprisingly intuitive once I understood the fundamentals.
 Continued learning about Git Basics.
 
 Going to revisit this topic next week for deeper understanding.
+
+
+<!-- snippet correction -->
